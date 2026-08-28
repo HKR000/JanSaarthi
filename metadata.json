@@ -1,0 +1,6 @@
+{
+  "name": "JanSaarthi",
+  "description": "Aapke liye kya available hai. Aapke liye kya behtar hai. Ab kya karna hai. (Know what is available. Understand what benefits you. Take your next best step.)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
